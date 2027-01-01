@@ -50,5 +50,3 @@
     "trailingComma": "es5"
   }
 }
-
-const broken = ;
