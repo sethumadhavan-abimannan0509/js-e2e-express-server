@@ -44,3 +44,7 @@ This is a basic Express.js server used for JS Dev Experience documentation, in p
 * [Dev Containers](docs/devcontainer.md)
 * [Sample: App Service full stack with Authentication](https://github.com/azure-samples/js-e2e-web-app-easy-auth-app-to-app)
 * [Samples: Azure TypeScript end to end](https://github.com/azure-samples/azure-typescript-e2e-apps)
+
+
+This project demonstrates student enrolment
+validation and automated approval workflows.
