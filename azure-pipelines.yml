@@ -19,3 +19,21 @@ steps:
     npm install
     npm run build
   displayName: 'npm install and build'
+
+# Archive the application into a ZIP file
+- task: ArchiveFiles@2
+  inputs:
+    rootFolderOrFile: '$(Build.SourcesDirectory)'
+    includeRootFolder: false
+    archiveType: 'zip'
+    archiveFile: '$(Build.ArtifactStagingDirectory)/app.zip'
+    replaceExistingArchive: true
+  displayName: 'Create ZIP Archive'
+
+# Publish the ZIP as a Pipeline Artifact
+- task: PublishPipelineArtifact@1
+  inputs:
+    targetPath: '$(Build.ArtifactStagingDirectory)/app.zip'
+    artifact: 'drop'
+    publishLocation: 'pipeline'
+  displayName: 'Publish Pipeline Artifact'
